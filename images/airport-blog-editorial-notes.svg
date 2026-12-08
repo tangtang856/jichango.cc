@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="机场节点故障排查与运维笔记图">
+  <rect width="1200" height="630" fill="#1e293b"/>
+  <rect x="110" y="75" width="980" height="480" rx="18" fill="#0f172a" stroke="#334155" stroke-width="2"/>
+  <rect x="110" y="75" width="980" height="46" rx="18" fill="#334155"/>
+  <circle cx="148" cy="98" r="8" fill="#f87171"/>
+  <circle cx="176" cy="98" r="8" fill="#fbbf24"/>
+  <circle cx="204" cy="98" r="8" fill="#34d399"/>
+  <text x="240" y="104" font-family="system-ui,-apple-system,Segoe UI,PingFang SC,Microsoft YaHei,sans-serif" font-size="15" font-weight="600" fill="#cbd5e1">checklist — 常见问题排查清单</text>
+  <g transform="translate(160,165)">
+    <rect width="34" height="34" rx="8" fill="#0f766e"/>
+    <path d="M9 17 L15 23 L26 11" fill="none" stroke="#ffffff" stroke-width="3.5" stroke-linecap="round"/>
+    <text x="54" y="25" font-family="system-ui,-apple-system,Segoe UI,PingFang SC,Microsoft YaHei,sans-serif" font-size="22" font-weight="700" fill="#f8fafc">1. 核对本地系统时间（误差 &lt; 60 秒）</text>
+  </g>
+  <g transform="translate(160,235)">
+    <rect width="34" height="34" rx="8" fill="#0f766e"/>
+    <path d="M9 17 L15 23 L26 11" fill="none" stroke="#ffffff" stroke-width="3.5" stroke-linecap="round"/>
+    <text x="54" y="25" font-family="system-ui,-apple-system,Segoe UI,PingFang SC,Microsoft YaHei,sans-serif" font-size="22" font-weight="700" fill="#f8fafc">2. 更新订阅时临时关闭冲突代理端口</text>
+  </g>
+  <g transform="translate(160,305)">
+    <rect width="34" height="34" rx="8" fill="#0f766e"/>
+    <path d="M9 17 L15 23 L26 11" fill="none" stroke="#ffffff" stroke-width="3.5" stroke-linecap="round"/>
+    <text x="54" y="25" font-family="system-ui,-apple-system,Segoe UI,PingFang SC,Microsoft YaHei,sans-serif" font-size="22" font-weight="700" fill="#f8fafc">3. 排查浏览器 DoH 与客户端 DNS 冲突</text>
+  </g>
+  <g transform="translate(160,375)">
+    <rect width="34" height="34" rx="8" fill="#334155"/>
+    <text x="17" y="24" text-anchor="middle" font-family="system-ui,-apple-system,Segoe UI,PingFang SC,Microsoft YaHei,sans-serif" font-size="18" font-weight="800" fill="#94a3b8">i</text>
+    <text x="54" y="25" font-family="system-ui,-apple-system,Segoe UI,PingFang SC,Microsoft YaHei,sans-serif" font-size="20" fill="#94a3b8">持续记录选购避坑、续费策略与日常排错方法</text>
+  </g>
+  <text x="160" y="495" font-family="system-ui,-apple-system,Segoe UI,PingFang SC,Microsoft YaHei,sans-serif" font-size="26" font-weight="800" fill="#2dd4bf">博客文章 · 实用维护与排错指南</text>
+</svg>

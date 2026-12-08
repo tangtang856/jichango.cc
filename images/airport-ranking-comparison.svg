@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="机场排行评分柱状对比图">
+  <rect width="1200" height="630" fill="#0f172a"/>
+  <rect x="70" y="64" width="1060" height="502" rx="22" fill="#1e293b" stroke="#334155" stroke-width="2"/>
+  <text x="120" y="132" font-family="system-ui,-apple-system,Segoe UI,PingFang SC,Microsoft YaHei,sans-serif" font-size="32" font-weight="800" fill="#f8fafc">机场排行量化评分模型</text>
+  <text x="120" y="168" font-family="system-ui,-apple-system,Segoe UI,PingFang SC,Microsoft YaHei,sans-serif" font-size="18" fill="#94a3b8">晚高峰稳定性 35% · 带宽吞吐 25% · 节点解锁 20% · 价格透明 20%</text>
+  <g transform="translate(120,215)">
+    <text x="0" y="26" font-family="system-ui,-apple-system,Segoe UI,PingFang SC,Microsoft YaHei,sans-serif" font-size="20" font-weight="700" fill="#38bdf8">#1 晚高峰稳定性</text>
+    <rect x="240" y="6" width="700" height="28" rx="14" fill="#0f172a"/>
+    <rect x="240" y="6" width="640" height="28" rx="14" fill="#38bdf8"/>
+    <text x="965" y="27" font-family="system-ui,-apple-system,Segoe UI,PingFang SC,Microsoft YaHei,sans-serif" font-size="18" font-weight="700" fill="#38bdf8">92分</text>
+  </g>
+  <g transform="translate(120,285)">
+    <text x="0" y="26" font-family="system-ui,-apple-system,Segoe UI,PingFang SC,Microsoft YaHei,sans-serif" font-size="20" font-weight="700" fill="#2dd4bf">#2 带宽与吞吐</text>
+    <rect x="240" y="6" width="700" height="28" rx="14" fill="#0f172a"/>
+    <rect x="240" y="6" width="590" height="28" rx="14" fill="#2dd4bf"/>
+    <text x="965" y="27" font-family="system-ui,-apple-system,Segoe UI,PingFang SC,Microsoft YaHei,sans-serif" font-size="18" font-weight="700" fill="#2dd4bf">86分</text>
+  </g>
+  <g transform="translate(120,355)">
+    <text x="0" y="26" font-family="system-ui,-apple-system,Segoe UI,PingFang SC,Microsoft YaHei,sans-serif" font-size="20" font-weight="700" fill="#818cf8">#3 地区与解锁</text>
+    <rect x="240" y="6" width="700" height="28" rx="14" fill="#0f172a"/>
+    <rect x="240" y="6" width="545" height="28" rx="14" fill="#818cf8"/>
+    <text x="965" y="27" font-family="system-ui,-apple-system,Segoe UI,PingFang SC,Microsoft YaHei,sans-serif" font-size="18" font-weight="700" fill="#818cf8">80分</text>
+  </g>
+  <g transform="translate(120,425)">
+    <text x="0" y="26" font-family="system-ui,-apple-system,Segoe UI,PingFang SC,Microsoft YaHei,sans-serif" font-size="20" font-weight="700" fill="#fbbf24">#4 价格与倍率</text>
+    <rect x="240" y="6" width="700" height="28" rx="14" fill="#0f172a"/>
+    <rect x="240" y="6" width="510" height="28" rx="14" fill="#fbbf24"/>
+    <text x="965" y="27" font-family="system-ui,-apple-system,Segoe UI,PingFang SC,Microsoft YaHei,sans-serif" font-size="18" font-weight="700" fill="#fbbf24">75分</text>
+  </g>
+  <text x="120" y="520" font-family="system-ui,-apple-system,Segoe UI,PingFang SC,Microsoft YaHei,sans-serif" font-size="16" fill="#64748b">jichango.cc · 拒绝单一闲时跑分排名</text>
+</svg>

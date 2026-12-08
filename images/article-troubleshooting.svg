@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="机场节点常见故障三步排查流程图">
+  <rect width="1200" height="630" fill="#1e293b"/>
+  <text x="600" y="105" text-anchor="middle" font-family="system-ui,-apple-system,Segoe UI,PingFang SC,Microsoft YaHei,sans-serif" font-size="32" font-weight="800" fill="#ffffff">节点连接异常三步快速排查</text>
+  <g transform="translate(85,175)">
+    <rect width="310" height="320" rx="18" fill="#0f172a" stroke="#f87171" stroke-width="2.5"/>
+    <text x="155" y="78" text-anchor="middle" font-family="system-ui,-apple-system,Segoe UI,PingFang SC,Microsoft YaHei,sans-serif" font-size="24" font-weight="800" fill="#fca5a5">STEP 01 · 订阅拉取</text>
+    <text x="155" y="155" text-anchor="middle" font-family="system-ui,-apple-system,Segoe UI,PingFang SC,Microsoft YaHei,sans-serif" font-size="18" fill="#e2e8f0">先关闭旧代理再更新订阅</text>
+    <text x="155" y="200" text-anchor="middle" font-family="system-ui,-apple-system,Segoe UI,PingFang SC,Microsoft YaHei,sans-serif" font-size="18" fill="#94a3b8">检查最新订阅域名</text>
+  </g>
+  <g transform="translate(445,175)">
+    <rect width="310" height="320" rx="18" fill="#0f172a" stroke="#fbbf24" stroke-width="2.5"/>
+    <text x="155" y="78" text-anchor="middle" font-family="system-ui,-apple-system,Segoe UI,PingFang SC,Microsoft YaHei,sans-serif" font-size="24" font-weight="800" fill="#fde68a">STEP 02 · 节点超时</text>
+    <text x="155" y="155" text-anchor="middle" font-family="system-ui,-apple-system,Segoe UI,PingFang SC,Microsoft YaHei,sans-serif" font-size="18" fill="#e2e8f0">同步本地系统时间</text>
+    <text x="155" y="200" text-anchor="middle" font-family="system-ui,-apple-system,Segoe UI,PingFang SC,Microsoft YaHei,sans-serif" font-size="18" fill="#94a3b8">核对套餐余量与有效期</text>
+  </g>
+  <g transform="translate(805,175)">
+    <rect width="310" height="320" rx="18" fill="#0f172a" stroke="#34d399" stroke-width="2.5"/>
+    <text x="155" y="78" text-anchor="middle" font-family="system-ui,-apple-system,Segoe UI,PingFang SC,Microsoft YaHei,sans-serif" font-size="24" font-weight="800" fill="#6ee7b7">STEP 03 · DNS 冲突</text>
+    <text x="155" y="155" text-anchor="middle" font-family="system-ui,-apple-system,Segoe UI,PingFang SC,Microsoft YaHei,sans-serif" font-size="18" fill="#e2e8f0">关闭浏览器冲突 DoH</text>
+    <text x="155" y="200" text-anchor="middle" font-family="system-ui,-apple-system,Segoe UI,PingFang SC,Microsoft YaHei,sans-serif" font-size="18" fill="#94a3b8">清理客户端 DNS 缓存</text>
+  </g>
+</svg>

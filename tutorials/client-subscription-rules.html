@@ -1,0 +1,311 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>主流客户端订阅导入与分流规则配置教程（新手避坑版） - 机场Go</title>
+  <meta name="description" content="分步讲解复制订阅链接、导入客户端、选择规则分流模式与开启 TUN 模式的完整操作与注意事项。">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://jichango.cc/tutorials/client-subscription-rules.html">
+  <link rel="sitemap" type="application/xml" title="Sitemap" href="../sitemap.xml">
+
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="主流客户端订阅导入与分流规则配置教程（新手避坑版） - 机场Go">
+  <meta property="og:description" content="分步讲解复制订阅链接、导入客户端、选择规则分流模式与开启 TUN 模式的完整操作与注意事项。">
+  <meta property="og:url" content="https://jichango.cc/tutorials/client-subscription-rules.html">
+  <meta property="og:site_name" content="机场Go">
+  <meta property="og:image" content="https://jichango.cc/images/article-client-rules.svg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+
+  <link rel="stylesheet" href="../css/style.css">
+  <script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@graph": [
+        {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+                {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "首页",
+                    "item": "https://jichango.cc/"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "使用教程",
+                    "item": "https://jichango.cc/tutorials/index.html"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 3,
+                    "name": "主流客户端订阅导入与分流规则配置教程（新手避坑版）",
+                    "item": "https://jichango.cc/tutorials/client-subscription-rules.html"
+                }
+            ]
+        },
+        {
+            "@type": "Article",
+            "headline": "主流客户端订阅导入与分流规则配置教程（新手避坑版）",
+            "description": "分步讲解复制订阅链接、导入客户端、选择规则分流模式与开启 TUN 模式的完整操作与注意事项。",
+            "image": "https://jichango.cc/images/article-client-rules.svg",
+            "datePublished": "2026-12-08T08:00:00+08:00",
+            "dateModified": "2026-12-08T15:00:00+08:00",
+            "inLanguage": "zh-CN",
+            "articleSection": "使用教程",
+            "author": {
+                "@type": "Organization",
+                "name": "机场Go",
+                "url": "https://jichango.cc/"
+            }
+        }
+    ]
+}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">跳到正文内容</a>
+
+  <header class="site-header" role="banner">
+    <div class="container header-inner">
+      <a class="brand-logo" href="../index.html" aria-label="机场Go (jichango.cc) 首页">
+        <span class="brand-mark" aria-hidden="true">JG</span>
+        <span class="brand-text">
+          <span class="brand-name">机场Go</span>
+          <span class="brand-sub">首选机场推荐与节点测评指南</span>
+        </span>
+      </a>
+      <details class="header-contact">
+        <summary class="header-contact-btn">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+          <span>联络我们</span>
+        </summary>
+        <div class="header-contact-menu" role="region" aria-label="官方联络方式">
+          <h3 class="contact-menu-title">商务合作与技术支持</h3>
+          <p class="contact-menu-desc">品牌收录、套餐勘误或业务咨询，欢迎通过以下官方渠道直达联系：</p>
+          <div class="contact-channel-list">
+            <a class="contact-channel-btn" href="mailto:xintangtang888@gmail.com">
+              <span class="contact-channel-icon is-gmail" aria-hidden="true">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+              </span>
+              <span class="contact-channel-meta">
+                <span class="contact-channel-name">Gmail 官方邮箱</span>
+                <span class="contact-channel-val">xintangtang888@gmail.com</span>
+              </span>
+            </a>
+            <a class="contact-channel-btn is-tg" href="https://t.me/xintangtang" target="_blank" rel="noopener noreferrer">
+              <span class="contact-channel-icon is-tg" aria-hidden="true">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M21.9 4.6c.3-1.2-.9-2.2-2-1.7L2.6 9.8c-1.2.5-1.1 2.2.1 2.6l4.4 1.4 1.7 5.3c.3 1 1.6 1.3 2.3.5l2.5-2.5 4.6 3.4c.9.7 2.2.2 2.5-.9l3.2-15zm-4.5 3.1-7.9 7.1-.3 3.2-1.1-3.6 9.3-6.7z"/></svg>
+              </span>
+              <span class="contact-channel-meta">
+                <span class="contact-channel-name">Telegram 即时联络</span>
+                <span class="contact-channel-val">@xintangtang</span>
+              </span>
+            </a>
+          </div>
+          <div class="contact-menu-foot">
+            <a href="../contact.html">查看完整联络说明 →</a>
+          </div>
+        </div>
+      </details>
+      <a class="header-compare-btn" href="../compare.html">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M16 3h5v5"/><path d="M4 20 21 3"/><path d="M21 16v5h-5"/><path d="M15 15 21 21"/><path d="M4 4l5 5"/></svg>
+        <span>机场对比</span>
+      </a>
+      <input type="checkbox" id="nav-toggle" class="nav-toggle-input" aria-label="切换主导航">
+      <label for="nav-toggle" class="nav-toggle-label">菜单</label>
+      <nav id="primary-nav" class="primary-nav" aria-label="主导航">
+        <ul class="nav-list">
+          <li><a href="../index.html">首页</a></li>
+          <li><a href="../recommend/index.html">机场推荐</a></li>
+          <li><a href="../ranking/index.html">机场排行</a></li>
+          <li><a href="../review/index.html">机场测评</a></li>
+          <li><a href="../knowledge/index.html">知识库</a></li>
+          <li><a href="../tutorials/index.html" class="is-active">使用教程</a></li>
+          <li><a href="../articles/index.html">博客文章</a></li>
+          <li><a href="../about.html">关于</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main id="main-content">
+    <div class="container">
+      <nav class="breadcrumbs" aria-label="面包屑导航">
+        <ol>
+          <li><a href="../index.html">首页</a></li>
+          <li><a href="index.html">使用教程</a></li>
+          <li><span aria-current="page">主流客户端订阅导入与分流规则配置教程（新手避坑版）</span></li>
+        </ol>
+      </nav>
+
+      <div class="content-with-sidebar">
+        <article class="post-article" itemscope itemtype="https://schema.org/Article">
+          <header class="post-header">
+            <div class="post-meta-top">
+              <a class="cat-badge" href="index.html">使用教程</a>
+              <span>jichango.cc 原创整理</span>
+            </div>
+            <h1 class="post-title" itemprop="headline">主流客户端订阅导入与分流规则配置教程（新手避坑版）</h1>
+            <div class="post-meta-bar">
+              <span>发布时间：<time datetime="2026-12-08" itemprop="datePublished">2026-12-08</time></span>
+              <span>最近更新：<time datetime="2026-12-08" itemprop="dateModified">2026-12-08</time></span>
+            </div>
+          </header>
+
+          <section class="facts-box" aria-label="信息核对与参数摘要">
+            <h2 class="facts-box-title">信息核对与参数摘要</h2>
+            <dl class="facts-grid">
+              <div class="fact-item"><dt>服务状态</dt><dd>教程有效</dd></div>
+              <div class="fact-item"><dt>参考价格</dt><dd>免费开源客户端指南</dd></div>
+              <div class="fact-item"><dt>节点地区</dt><dd>全平台适用</dd></div>
+              <div class="fact-item"><dt>支持协议</dt><dd>Clash / Mihomo / Sing-box</dd></div>
+              <div class="fact-item"><dt>信息来源</dt><dd>Windows / macOS / iOS / Android 通用操作步骤</dd></div>
+              <div class="fact-item"><dt>核对日期</dt><dd>2026-12-08</dd></div>
+            </dl>
+          </section>
+
+          <figure class="post-cover">
+            <img src="../images/article-client-rules.svg" alt="主流客户端订阅导入与分流规则配置教程（新手避坑版） 配图" width="1200" height="630" loading="eager" itemprop="image">
+            <figcaption>日常建议保持规则分流模式，兼顾国内直连速度与流量节省</figcaption>
+          </figure>
+
+          <nav class="toc-box" aria-label="文章目录">
+            <h2 class="toc-title">本文目录</h2>
+            <ul class="toc-list">
+              <li><a href="#sec-1">一、标准配置四步走</a></li>
+              <li><a href="#sec-2">二、常见注意事项</a></li>
+            </ul>
+          </nav>
+
+          <div class="prose" itemprop="articleBody">
+<p>选好机场后，正确配置客户端同样重要。合理的分流规则既能保证国内网站直连高速访问，也能避免不必要的代理流量消耗。</p>
+<h2 id="sec-1">一、标准配置四步走</h2>
+<ol>
+  <li><strong>复制订阅链接</strong>：在机场用户中心复制对应客户端格式的订阅 URL（切勿公开分享订阅地址）。</li>
+  <li><strong>导入订阅并更新</strong>：在客户端中选择「从 URL 导入」或「添加订阅」，拉取最新节点列表。</li>
+  <li><strong>选择规则模式（Rule）</strong>：日常使用建议保持「规则（Rule）」模式，而非「全局（Global）」，这样国内银行、视频与常用 App 会自动直连。</li>
+  <li><strong>开启系统代理或 TUN 模式</strong>：浏览器访问一般开启系统代理即可；终端命令行或桌面软件需要走代理时，可按需开启 TUN 虚拟网卡模式。</li>
+</ol>
+<h2 id="sec-2">二、常见注意事项</h2>
+<ul>
+  <li>切换机场或更新套餐后，记得点击一次「更新订阅」以同步新节点与到期时间。</li>
+  <li>同一时间不要同时开启多个代理客户端或浏览器代理插件，以免端口冲突。如遇异常可查看<a href="../articles/troubleshooting-checklist.html">常见问题排查清单</a>。</li>
+</ul>
+          </div>
+
+          
+          <nav class="post-prev-next" aria-label="文章上下篇导航">
+            <a class="prev-next-card is-prev" href="tutorial-080.html">
+              <span class="prev-next-label">← 上一篇</span>
+              <span class="prev-next-title">多设备间安全备份与同步客户端配置文件（去敏备份方法）</span>
+            </a>
+            <a class="prev-next-card is-center" href="index.html">
+              <span>返回使用教程目录</span>
+            </a>
+            <a class="prev-next-card is-next" href="tutorial-001.html">
+              <span class="prev-next-label">下一篇 →</span>
+              <span class="prev-next-title">Clash Verge Rev 下载安装与中文界面初始化教程</span>
+            </a>
+          </nav>
+
+          <section class="related-section" aria-label="相关推荐">
+            <h2 class="related-title">站内延伸阅读</h2>
+            <div class="related-grid">
+              <article class="related-card">
+                <span class="related-cat">机场推荐</span>
+                <h3><a href="../recommend/preferred-airport-selection-guide.html">2026 首选机场推荐筛选指南</a></h3>
+                <p>按线路类型、晚高峰可用率、协议支持与倍率规则拆解选择方法。</p>
+              </article>
+              <article class="related-card">
+                <span class="related-cat">使用教程</span>
+                <h3><a href="../tutorials/client-subscription-rules.html">主流客户端订阅导入与分流教程</a></h3>
+                <p>四步完成订阅导入、规则模式与 TUN 模式配置。</p>
+              </article>
+            </div>
+          </section>
+        </article>
+
+        <aside class="sidebar" aria-label="侧边栏">
+          <section class="widget-card">
+            <h2 class="widget-title">栏目导航</h2>
+            <ul class="sidebar-cat-list">
+              <li><a href="../recommend/index.html"><span>机场推荐</span><span class="badge-count">2</span></a></li>
+              <li><a href="../ranking/index.html"><span>机场排行</span><span class="badge-count">1</span></a></li>
+              <li><a href="../review/index.html"><span>机场测评</span><span class="badge-count">2</span></a></li>
+              <li><a href="../knowledge/index.html"><span>知识库</span><span class="badge-count">2</span></a></li>
+              <li><a href="../tutorials/index.html"><span>使用教程</span><span class="badge-count">1</span></a></li>
+              <li><a href="../articles/index.html"><span>博客文章</span><span class="badge-count">1</span></a></li>
+            </ul>
+          </section>
+
+          <section class="widget-card">
+            <h2 class="widget-title">近期更新</h2>
+            <ul class="sidebar-post-list">
+              <li>
+                <a href="../recommend/preferred-airport-selection-guide.html">2026 首选机场推荐筛选指南：按稳定、性价比与场景怎么选</a>
+                <span class="sidebar-post-meta">机场推荐 · 2026-12-08</span>
+              </li>
+              <li>
+                <a href="../review/iepl-peak-hour-review.html">IEPL 专线机场晚高峰实测记录：香港、日本与新加坡节点对比</a>
+                <span class="sidebar-post-meta">机场测评 · 2026-12-08</span>
+              </li>
+              <li>
+                <a href="../knowledge/proxy-protocols-comparison.html">Shadowsocks、Trojan、VLESS 与 Hysteria2 协议差异</a>
+                <span class="sidebar-post-meta">知识库 · 2026-12-08</span>
+              </li>
+            </ul>
+          </section>
+
+          <section class="widget-card">
+            <h2 class="widget-title">内容核对原则</h2>
+            <p class="muted-text">
+              机场价格、节点数量与解锁状态具有时效性。站内测评与「首选机场推荐」均标注来源与核对日期，欢迎通过<a href="../contact.html">联系页面</a>反馈。
+            </p>
+          </section>
+        </aside>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container footer-grid">
+      <div>
+        <h2 class="footer-heading">机场Go · jichango.cc</h2>
+        <p class="footer-desc">聚焦机场节点服务介绍、方案对比、使用体验与协议知识整理，持续更新「首选机场推荐」参考内容。</p>
+      </div>
+      <div>
+        <h2 class="footer-heading">核心栏目</h2>
+        <ul class="footer-links">
+          <li><a href="../recommend/index.html">机场推荐</a></li>
+          <li><a href="../ranking/index.html">机场排行</a></li>
+          <li><a href="../review/index.html">机场测评</a></li>
+          <li><a href="../knowledge/index.html">知识库</a></li>
+          <li><a href="../tutorials/index.html">使用教程</a></li>
+          <li><a href="../articles/index.html">博客文章</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="footer-heading">站点信息</h2>
+        <ul class="footer-links">
+          <li><a href="../about.html">关于我们</a></li>
+          <li><a href="../contact.html">联系我们</a></li>
+          <li><a href="../privacy.html">隐私说明</a></li>
+          <li><a href="../sitemap.xml">站点地图 (XML)</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="footer-heading">联系与维护</h2>
+        <p class="footer-desc">反馈邮箱：<a href="mailto:xintangtang888@gmail.com">xintangtang888@gmail.com</a> · Telegram：<a href="https://t.me/xintangtang" target="_blank" rel="noopener noreferrer">@xintangtang</a></p>
+        <p class="footer-desc">每篇测评与套餐对比均标注信息来源与最近核对日期，便于持续追踪变更。</p>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p class="footer-note">本站仅整理公开技术资料、网络协议知识与服务信息核对记录，供信息参考。</p>
+      <p class="footer-copy">&copy; 2026 jichango.cc</p>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="代理协议与加密传输架构示意图">
+  <rect width="1200" height="630" fill="#18181b"/>
+  <g transform="translate(90,145)">
+    <rect x="0" y="0" width="210" height="230" rx="16" fill="#27272a" stroke="#3f3f46" stroke-width="2"/>
+    <text x="105" y="105" text-anchor="middle" font-family="system-ui,-apple-system,Segoe UI,PingFang SC,Microsoft YaHei,sans-serif" font-size="24" font-weight="800" fill="#f4f4f5">本地客户端</text>
+    <text x="105" y="145" text-anchor="middle" font-family="system-ui,-apple-system,Segoe UI,PingFang SC,Microsoft YaHei,sans-serif" font-size="16" fill="#a1a1aa">Rule 分流 / TUN</text>
+  </g>
+  <path d="M315 260 L435 260" stroke="#34d399" stroke-width="5" stroke-dasharray="10 6"/>
+  <g transform="translate(450,95)">
+    <rect x="0" y="0" width="300" height="330" rx="18" fill="#064e3b" stroke="#34d399" stroke-width="2.5"/>
+    <text x="150" y="56" text-anchor="middle" font-family="system-ui,-apple-system,Segoe UI,PingFang SC,Microsoft YaHei,sans-serif" font-size="22" font-weight="800" fill="#6ee7b7">加密传输协议层</text>
+    <rect x="32" y="84" width="236" height="46" rx="8" fill="#022c22"/>
+    <text x="150" y="114" text-anchor="middle" font-family="system-ui,-apple-system,Segoe UI,PingFang SC,Microsoft YaHei,sans-serif" font-size="18" font-weight="700" fill="#ecfdf5">Shadowsocks (AEAD)</text>
+    <rect x="32" y="144" width="236" height="46" rx="8" fill="#022c22"/>
+    <text x="150" y="174" text-anchor="middle" font-family="system-ui,-apple-system,Segoe UI,PingFang SC,Microsoft YaHei,sans-serif" font-size="18" font-weight="700" fill="#ecfdf5">Trojan (TLS 伪装)</text>
+    <rect x="32" y="204" width="236" height="46" rx="8" fill="#022c22"/>
+    <text x="150" y="234" text-anchor="middle" font-family="system-ui,-apple-system,Segoe UI,PingFang SC,Microsoft YaHei,sans-serif" font-size="18" font-weight="700" fill="#ecfdf5">VLESS (Reality)</text>
+    <rect x="32" y="264" width="236" height="46" rx="8" fill="#022c22"/>
+    <text x="150" y="294" text-anchor="middle" font-family="system-ui,-apple-system,Segoe UI,PingFang SC,Microsoft YaHei,sans-serif" font-size="18" font-weight="700" fill="#ecfdf5">Hysteria2 (QUIC)</text>
+  </g>
+  <path d="M765 260 L885 260" stroke="#34d399" stroke-width="5" stroke-dasharray="10 6"/>
+  <g transform="translate(900,145)">
+    <rect x="0" y="0" width="210" height="230" rx="16" fill="#27272a" stroke="#3f3f46" stroke-width="2"/>
+    <text x="105" y="105" text-anchor="middle" font-family="system-ui,-apple-system,Segoe UI,PingFang SC,Microsoft YaHei,sans-serif" font-size="24" font-weight="800" fill="#f4f4f5">中转 / 专线落地</text>
+    <text x="105" y="145" text-anchor="middle" font-family="system-ui,-apple-system,Segoe UI,PingFang SC,Microsoft YaHei,sans-serif" font-size="16" fill="#a1a1aa">BGP · IEPL · IPLC</text>
+  </g>
+  <text x="600" y="545" text-anchor="middle" font-family="system-ui,-apple-system,Segoe UI,PingFang SC,Microsoft YaHei,sans-serif" font-size="28" font-weight="800" fill="#f4f4f5">知识库 · 代理协议与专线原理图解</text>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="IEPL 专线节点实测数据卡片图">
+  <rect width="1200" height="630" fill="#0f172a"/>
+  <g transform="translate(90,150)">
+    <rect width="310" height="320" rx="18" fill="#1e293b" stroke="#2dd4bf" stroke-width="2.5"/>
+    <text x="155" y="70" text-anchor="middle" font-family="system-ui,-apple-system,Segoe UI,PingFang SC,Microsoft YaHei,sans-serif" font-size="24" font-weight="800" fill="#2dd4bf">香港 IEPL</text>
+    <text x="155" y="155" text-anchor="middle" font-family="system-ui,-apple-system,Segoe UI,PingFang SC,Microsoft YaHei,sans-serif" font-size="52" font-weight="800" fill="#ffffff">35 ms</text>
+    <text x="155" y="215" text-anchor="middle" font-family="system-ui,-apple-system,Segoe UI,PingFang SC,Microsoft YaHei,sans-serif" font-size="18" fill="#94a3b8">丢包率 &lt; 0.2%</text>
+    <text x="155" y="255" text-anchor="middle" font-family="system-ui,-apple-system,Segoe UI,PingFang SC,Microsoft YaHei,sans-serif" font-size="18" fill="#cbd5e1">4K 秒开 · 低延迟</text>
+  </g>
+  <g transform="translate(445,150)">
+    <rect width="310" height="320" rx="18" fill="#1e293b" stroke="#60a5fa" stroke-width="2.5"/>
+    <text x="155" y="70" text-anchor="middle" font-family="system-ui,-apple-system,Segoe UI,PingFang SC,Microsoft YaHei,sans-serif" font-size="24" font-weight="800" fill="#60a5fa">日本 IEPL</text>
+    <text x="155" y="155" text-anchor="middle" font-family="system-ui,-apple-system,Segoe UI,PingFang SC,Microsoft YaHei,sans-serif" font-size="52" font-weight="800" fill="#ffffff">64 ms</text>
+    <text x="155" y="215" text-anchor="middle" font-family="system-ui,-apple-system,Segoe UI,PingFang SC,Microsoft YaHei,sans-serif" font-size="18" fill="#94a3b8">丢包率 &lt; 0.5%</text>
+    <text x="155" y="255" text-anchor="middle" font-family="system-ui,-apple-system,Segoe UI,PingFang SC,Microsoft YaHei,sans-serif" font-size="18" fill="#cbd5e1">稳定高吞吐</text>
+  </g>
+  <g transform="translate(800,150)">
+    <rect width="310" height="320" rx="18" fill="#1e293b" stroke="#818cf8" stroke-width="2.5"/>
+    <text x="155" y="70" text-anchor="middle" font-family="system-ui,-apple-system,Segoe UI,PingFang SC,Microsoft YaHei,sans-serif" font-size="24" font-weight="800" fill="#818cf8">新加坡 IEPL</text>
+    <text x="155" y="155" text-anchor="middle" font-family="system-ui,-apple-system,Segoe UI,PingFang SC,Microsoft YaHei,sans-serif" font-size="52" font-weight="800" fill="#ffffff">78 ms</text>
+    <text x="155" y="215" text-anchor="middle" font-family="system-ui,-apple-system,Segoe UI,PingFang SC,Microsoft YaHei,sans-serif" font-size="18" fill="#94a3b8">丢包率 &lt; 0.5%</text>
+    <text x="155" y="255" text-anchor="middle" font-family="system-ui,-apple-system,Segoe UI,PingFang SC,Microsoft YaHei,sans-serif" font-size="18" fill="#cbd5e1">东南亚 &amp; AI 工具</text>
+  </g>
+  <text x="600" y="88" text-anchor="middle" font-family="system-ui,-apple-system,Segoe UI,PingFang SC,Microsoft YaHei,sans-serif" font-size="28" font-weight="800" fill="#f8fafc">晚高峰三地 IEPL 专线实测均值</text>
+</svg>

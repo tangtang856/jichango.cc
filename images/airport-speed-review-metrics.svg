@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="机场测评晚高峰延迟与速率波形图">
+  <rect width="1200" height="630" fill="#0c192c"/>
+  <g stroke="#1e3a5f" stroke-width="1">
+    <line x1="90" y1="140" x2="1110" y2="140"/>
+    <line x1="90" y1="240" x2="1110" y2="240"/>
+    <line x1="90" y1="340" x2="1110" y2="340"/>
+    <line x1="90" y1="440" x2="1110" y2="440"/>
+  </g>
+  <path d="M90 360 L210 345 L330 352 L450 328 L570 336 L690 318 L810 330 L930 322 L1050 315 L1110 318" fill="none" stroke="#60a5fa" stroke-width="5" stroke-linecap="round"/>
+  <path d="M90 250 L210 242 L330 260 L450 230 L570 248 L690 218 L810 235 L930 220 L1050 212 L1110 216" fill="none" stroke="#34d399" stroke-width="5" stroke-linecap="round"/>
+  <g fill="#0c192c" stroke="#34d399" stroke-width="3">
+    <circle cx="330" cy="260" r="7"/><circle cx="690" cy="218" r="7"/><circle cx="1050" cy="212" r="7"/>
+  </g>
+  <g transform="translate(90,52)">
+    <rect width="260" height="58" rx="12" fill="#172554" stroke="#3b82f6"/>
+    <text x="20" y="36" font-family="system-ui,-apple-system,Segoe UI,PingFang SC,Microsoft YaHei,sans-serif" font-size="20" font-weight="700" fill="#93c5fd">HK IEPL · 28–42 ms</text>
+  </g>
+  <g transform="translate(380,52)">
+    <rect width="260" height="58" rx="12" fill="#064e3b" stroke="#10b981"/>
+    <text x="20" y="36" font-family="system-ui,-apple-system,Segoe UI,PingFang SC,Microsoft YaHei,sans-serif" font-size="20" font-weight="700" fill="#6ee7b7">JP IEPL · 55–75 ms</text>
+  </g>
+  <g transform="translate(670,52)">
+    <rect width="260" height="58" rx="12" fill="#1e293b" stroke="#64748b"/>
+    <text x="20" y="36" font-family="system-ui,-apple-system,Segoe UI,PingFang SC,Microsoft YaHei,sans-serif" font-size="20" font-weight="700" fill="#cbd5e1">丢包率 &lt; 0.5%</text>
+  </g>
+  <text x="90" y="530" font-family="system-ui,-apple-system,Segoe UI,PingFang SC,Microsoft YaHei,sans-serif" font-size="34" font-weight="800" fill="#ffffff">机场测评 · 晚高峰 20:30–22:30 连续采样</text>
+  <text x="90" y="572" font-family="system-ui,-apple-system,Segoe UI,PingFang SC,Microsoft YaHei,sans-serif" font-size="19" fill="#94a3b8">真实带宽吞吐、RTT 延迟波动与流媒体解锁记录</text>
+</svg>

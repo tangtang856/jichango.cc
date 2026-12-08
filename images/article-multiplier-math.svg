@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="机场节点倍率计费对比图">
+  <rect width="1200" height="630" fill="#1a1c2c"/>
+  <text x="600" y="100" text-anchor="middle" font-family="system-ui,-apple-system,Segoe UI,PingFang SC,Microsoft YaHei,sans-serif" font-size="32" font-weight="800" fill="#ffffff">下载 1 GB 文件的实际套餐消耗对比</text>
+  <g transform="translate(100,165)">
+    <rect width="300" height="330" rx="18" fill="#064e3b" stroke="#34d399" stroke-width="2.5"/>
+    <text x="150" y="95" text-anchor="middle" font-family="system-ui,-apple-system,Segoe UI,PingFang SC,Microsoft YaHei,sans-serif" font-size="48" font-weight="800" fill="#34d399">0.5x</text>
+    <text x="150" y="165" text-anchor="middle" font-family="system-ui,-apple-system,Segoe UI,PingFang SC,Microsoft YaHei,sans-serif" font-size="22" font-weight="700" fill="#ffffff">低倍率节点</text>
+    <text x="150" y="235" text-anchor="middle" font-family="system-ui,-apple-system,Segoe UI,PingFang SC,Microsoft YaHei,sans-serif" font-size="26" font-weight="800" fill="#a7f3d0">仅扣 0.5 GB</text>
+  </g>
+  <g transform="translate(450,165)">
+    <rect width="300" height="330" rx="18" fill="#1e293b" stroke="#38bdf8" stroke-width="2.5"/>
+    <text x="150" y="95" text-anchor="middle" font-family="system-ui,-apple-system,Segoe UI,PingFang SC,Microsoft YaHei,sans-serif" font-size="48" font-weight="800" fill="#38bdf8">1.0x</text>
+    <text x="150" y="165" text-anchor="middle" font-family="system-ui,-apple-system,Segoe UI,PingFang SC,Microsoft YaHei,sans-serif" font-size="22" font-weight="700" fill="#ffffff">标准倍率节点</text>
+    <text x="150" y="235" text-anchor="middle" font-family="system-ui,-apple-system,Segoe UI,PingFang SC,Microsoft YaHei,sans-serif" font-size="26" font-weight="800" fill="#bae6fd">扣除 1.0 GB</text>
+  </g>
+  <g transform="translate(800,165)">
+    <rect width="300" height="330" rx="18" fill="#3b1d2e" stroke="#f472b6" stroke-width="2.5"/>
+    <text x="150" y="95" text-anchor="middle" font-family="system-ui,-apple-system,Segoe UI,PingFang SC,Microsoft YaHei,sans-serif" font-size="48" font-weight="800" fill="#f472b6">2.0x</text>
+    <text x="150" y="165" text-anchor="middle" font-family="system-ui,-apple-system,Segoe UI,PingFang SC,Microsoft YaHei,sans-serif" font-size="22" font-weight="700" fill="#ffffff">高成本专线节点</text>
+    <text x="150" y="235" text-anchor="middle" font-family="system-ui,-apple-system,Segoe UI,PingFang SC,Microsoft YaHei,sans-serif" font-size="26" font-weight="800" fill="#fbcfe8">扣除 2.0 GB</text>
+  </g>
+</svg>

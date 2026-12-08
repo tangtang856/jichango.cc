@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="客户端规则分流与直连策略示意图">
+  <rect width="1200" height="630" fill="#1e1b4b"/>
+  <rect x="110" y="190" width="260" height="240" rx="18" fill="#312e81" stroke="#818cf8" stroke-width="2.5"/>
+  <text x="240" y="295" text-anchor="middle" font-family="system-ui,-apple-system,Segoe UI,PingFang SC,Microsoft YaHei,sans-serif" font-size="26" font-weight="800" fill="#ffffff">Rule 规则引擎</text>
+  <text x="240" y="340" text-anchor="middle" font-family="system-ui,-apple-system,Segoe UI,PingFang SC,Microsoft YaHei,sans-serif" font-size="17" fill="#c7d2fe">智能识别请求目标</text>
+  <path d="M370 265 L560 175" stroke="#34d399" stroke-width="5"/>
+  <path d="M370 315 L560 315" stroke="#38bdf8" stroke-width="5"/>
+  <path d="M370 365 L560 455" stroke="#f87171" stroke-width="5"/>
+  <rect x="560" y="125" width="520" height="90" rx="14" fill="#064e3b" stroke="#34d399" stroke-width="2"/>
+  <text x="600" y="178" font-family="system-ui,-apple-system,Segoe UI,PingFang SC,Microsoft YaHei,sans-serif" font-size="22" font-weight="700" fill="#ecfdf5">DIRECT → 国内网站、网银与常用 App 直连</text>
+  <rect x="560" y="270" width="520" height="90" rx="14" fill="#0c4a6e" stroke="#38bdf8" stroke-width="2"/>
+  <text x="600" y="323" font-family="system-ui,-apple-system,Segoe UI,PingFang SC,Microsoft YaHei,sans-serif" font-size="22" font-weight="700" fill="#f0f9ff">PROXY → 国际站点经首选机场节点转发</text>
+  <rect x="560" y="415" width="520" height="90" rx="14" fill="#450a0a" stroke="#f87171" stroke-width="2"/>
+  <text x="600" y="468" font-family="system-ui,-apple-system,Segoe UI,PingFang SC,Microsoft YaHei,sans-serif" font-size="22" font-weight="700" fill="#fef2f2">REJECT → 拦截已知异常追踪请求</text>
+</svg>

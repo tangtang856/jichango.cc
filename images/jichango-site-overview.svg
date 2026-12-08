@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="jichango.cc 全球节点路由拓扑示意图">
+  <defs>
+    <linearGradient id="bg1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#042f2e"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg1)"/>
+  <g stroke="#14b8a6" stroke-opacity="0.22" stroke-width="2" fill="none">
+    <ellipse cx="600" cy="315" rx="460" ry="210"/>
+    <ellipse cx="600" cy="315" rx="310" ry="140"/>
+    <path d="M220 350 Q 430 160 660 260 T 980 220" stroke="#2dd4bf" stroke-width="3" stroke-opacity="0.7" stroke-dasharray="8 6"/>
+    <path d="M220 350 Q 500 440 740 390 T 990 420" stroke="#38bdf8" stroke-width="2.5" stroke-opacity="0.65"/>
+  </g>
+  <g fill="#0f172a" stroke="#2dd4bf" stroke-width="3">
+    <circle cx="220" cy="350" r="24"/>
+    <circle cx="660" cy="260" r="22"/>
+    <circle cx="740" cy="390" r="20"/>
+    <circle cx="980" cy="220" r="22"/>
+    <circle cx="990" cy="420" r="18"/>
+  </g>
+  <g fill="#2dd4bf">
+    <circle cx="220" cy="350" r="8"/>
+    <circle cx="660" cy="260" r="7"/>
+    <circle cx="740" cy="390" r="6"/>
+    <circle cx="980" cy="220" r="7"/>
+    <circle cx="990" cy="420" r="6"/>
+  </g>
+  <g font-family="system-ui,-apple-system,Segoe UI,PingFang SC,Microsoft YaHei,sans-serif" fill="#e2e8f0" font-size="18" font-weight="600" text-anchor="middle">
+    <text x="220" y="402">本地入口</text>
+    <text x="660" y="224">HK · 香港节点</text>
+    <text x="740" y="436">SG · 新加坡</text>
+    <text x="980" y="184">JP · 日本</text>
+    <text x="990" y="464">US · 美国</text>
+  </g>
+  <rect x="64" y="56" width="210" height="38" rx="19" fill="#14b8a6" fill-opacity="0.2" stroke="#2dd4bf"/>
+  <text x="169" y="81" text-anchor="middle" font-family="system-ui,-apple-system,Segoe UI,PingFang SC,Microsoft YaHei,sans-serif" font-size="16" font-weight="700" fill="#5eead4">JICHANGO.CC</text>
+  <text x="64" y="520" font-family="system-ui,-apple-system,Segoe UI,PingFang SC,Microsoft YaHei,sans-serif" font-size="36" font-weight="800" fill="#ffffff">首选机场推荐与节点测评</text>
+  <text x="64" y="564" font-family="system-ui,-apple-system,Segoe UI,PingFang SC,Microsoft YaHei,sans-serif" font-size="20" fill="#94a3b8">多地区线路拓扑 · 方案对比 · 协议知识 · 使用指南</text>
+</svg>
